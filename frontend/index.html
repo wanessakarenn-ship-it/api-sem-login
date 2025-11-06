@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API de Rastreamento de Sessão (Métricas)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>API de Rastreamento e Métricas (Modo Anônimo)</h1>
+    
+    <section id="protected-area">
+        <h2>Ações e Relatórios (Rastreamento de Sessão)</h2>
+        <p>ID da Sessão Atual: <strong id="current-session-id">Gerando...</strong></p>
+
+        <div class="report-buttons">
+            <button onclick="generateReportA()">1. Gerar Relatório de Inventário (POST)</button>
+            <button onclick="viewGroupMetrics()">2. Ver Métricas Globais (GET /metrics)</button>
+        </div>
+
+        <button onclick="resetSession()">Reiniciar Sessão (Novo Visitante)</button>
+
+        <hr>
+
+        <h3>Resultado da Última Ação:</h3>
+        <pre id="results-output"></pre>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

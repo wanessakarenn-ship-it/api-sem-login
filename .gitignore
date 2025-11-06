@@ -1,0 +1,27 @@
+# Dependency Directories
+node_modules/
+/backend/node_modules
+/frontend/node_modules
+
+# Logs and Lock Files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Node/TypeScript Artifacts
+/backend/dist
+/backend/build
+
+# Environment Variables
+/backend/.env
+.env
+.env.*
+
+# IDE and Editor Files
+# Pasta de configuração do VS Code
+.vscode/
+
+# OS generated files
+.DS_Store
+Thumbs.db
