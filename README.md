@@ -33,7 +33,7 @@ Para executar o projeto, você precisará ter o Node.js/npm e uma instância do 
 ### 1. Pré-requisitos
 
 * **Node.js** (v18+)
-* **npm** ou **yarn**
+* **npm**
 * **PostgreSQL** (Rodando localmente ou via Docker)
 
 ### 2. Configuração do Backend
@@ -41,18 +41,19 @@ Para executar o projeto, você precisará ter o Node.js/npm e uma instância do 
 **a. Instalação de Dependências:**
 ```bash
 cd backend
-npm install
+npm ci
+npm test
 ```
 
 **b. Variáveis de Ambiente (.env):**
 Crie um arquivo chamado `.env` na raiz do diretório `backend` e configure a conexão com seu PostgreSQL.
 ```
 # Exemplo de .env
-PG_HOST=localhost
-PG_USER=seu_usuario
-PG_PASSWORD=sua_senha
-PG_DATABASE=seu_banco_de_dados_de_rastreamento
-PG_PORT=5432
+PGHOST=localhost
+PGUSER=seu_usuario
+PGPASSWORD=sua_senha
+PGDATABASE=seu_banco_de_dados_de_rastreamento
+PGPORT=5432
 PORT=3000
 ```
 
